@@ -1,0 +1,58 @@
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  padding: 0px 7%;
+}
+h1{
+  font: Montserrat;
+  font-weight: 800;
+  font-size: 74px;
+  font-style: ExtraBold;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-subtitle {
+  color: #e6a23c;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  font-size: 55px;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero-description {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.explore-btn:hover {
+  background: #c98927;
+}
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1050px;
+  height: 1050.84px;
+}
